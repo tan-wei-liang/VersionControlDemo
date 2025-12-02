@@ -5,3 +5,6 @@ VersionControlDemo.sln
 Library/
 Logs/
 UserSettings/
+obj/
+.vs/
+Temp/
